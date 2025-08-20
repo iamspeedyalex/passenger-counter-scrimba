@@ -1,0 +1,63 @@
+body {
+    background-image: url("/train-station.jpg"); /* first layer */
+    background-size: cover;
+    font-family: "Limelight", -apple-system, "Luckiest Guy", BlinkMacSystemFont, 'Segoe UI', Oxygen, Cantarell, Roboto, Ubuntu, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: black;
+    text-shadow: 0 0 1px white;
+    text-align: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    font-family: "Luckiest Guy", "Limelight", -apple-system, BlinkMacSystemFont, 'Segoe UI', Oxygen, Cantarell, Roboto, Ubuntu, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-shadow: 0 0 2px white;
+    border: 1px solid white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #000;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: #6CBE45;
+}
+
+#decrement-btn {
+    background: #FF6F61;
+}
+
+#save-btn {
+    background: lightblue;
+}
+
+#reset-btn {
+    background: pink;
+    transition: background-color 0.2s ease;
+}
+
+#reset-btn:hover {
+    background: #e591a3;
+    cursor: pointer;
+}
+
+#save-el {
+    font-weight: bold;
+    background-color: orange;
+    margin: 15px 10%;
+    border: 1px lightgoldenrodyellow;
+    border-style: dashed solid;
+    border-radius: 7px;
+}
